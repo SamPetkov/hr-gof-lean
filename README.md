@@ -15,7 +15,7 @@ Everywhere-Nontrivial Goodness-of-Fit Testing for the Hüsler–Reiss Domain of 
 
 ## Main theorem
 
-`SolveAll.HuslerReissDomainGoodnessOfFit` states Theorem 1.3 of the paper: for `d ≥ 2` and
+`SolveAll.HuslerReissDomainGoodnessOfFit` states Theorem 1.4 of the paper: for `d ≥ 2` and
 `0 < α < 1`, no sequence of Borel-measurable `[0,1]`-valued tests with pointwise asymptotic size at
 most `α` on standardization-invariant strict Hüsler–Reiss null laws can (1) attain limsup power at
 least `β`, for some `β > α`, at every alternative in the max-domain of attraction of a continuous
