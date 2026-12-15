@@ -4,6 +4,20 @@ Companion repository for the preprint *Unconditional Impossibility of Consistent
 Everywhere-Nontrivial Goodness-of-Fit Testing for the Hüsler–Reiss Domain of Attraction*
 (Samuil Petkov).
 
+<!-- mathematical-illustration -->
+## Can two rivers look alike in every ordinary flood and differ in the extremes?
+
+Suppose we want to know whether the largest flows in two rivers, suitably rescaled, eventually follow a Hüsler–Reiss model of joint extremes. Two models can give each river exactly the same distribution and differ in how the rivers move together only when a hidden storm intensity reaches $R$. In the paper’s construction that happens with probability $1/R$. With 100 independent storms and $R=10{,}000$, the models’ rejection probabilities for **any** test differ by at most one percentage point.
+
+A rare event can eventually show up. The key step is to arrange changes farther and farther into the tail to build a single fixed alternative. For the testing problem posed by Engelke, Lalancette and Volgushev, Petkov’s Lean-verified theorem shows that without assumptions on how fast the tails converge, every test controlling its asymptotic false-alarm rate at $\alpha$ has some alternative for which the lower limit of its rejection probability is at most $\alpha$. This leaves open what can be guaranteed under additional rate assumptions.
+
+![As the hidden threshold rises, fewer of 200 simulated samples contain a qualifying storm, and the exact probability drops below the 100/R bound.](docs/intuition/motion.gif)
+
+Each dot represents one simulated batch of 100 Pareto draws, and the curves give the exact chance of reaching the threshold and its upper bound for this single step of the proof.
+
+[Reproduce the animation](docs/intuition/make_motion.py)
+<!-- /mathematical-illustration -->
+
 ## Contents
 
 | File | What it is |
